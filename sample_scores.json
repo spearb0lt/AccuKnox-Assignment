@@ -1,0 +1,13 @@
+{
+  "scores": [
+    {"student": "Asha", "score": 82},
+    {"student": "Rohan", "score": 67},
+    {"student": "Meera", "score": 91},
+    {"student": "Kabir", "score": 74},
+    {"student": "Ishaan", "score": 58},
+    {"student": "Zoya", "score": 88},
+    {"student": "Dev", "score": 79},
+    {"student": "Nikhil", "score": "absent"},
+    {"student": "Priya", "score": 104}
+  ]
+}
